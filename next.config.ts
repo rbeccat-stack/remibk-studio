@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // L'agent vocal est archivé (tag git archive/agent-vocal) : les QR codes vers /agent mènent à l'accueil
+  async redirects() {
+    return [{ source: "/agent", destination: "/", permanent: false }];
+  },
   // Pages HTML statiques de public/ servies sans le « /index.html » dans l'URL
   async rewrites() {
     return {
