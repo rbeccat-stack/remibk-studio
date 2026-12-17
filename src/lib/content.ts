@@ -454,77 +454,11 @@ export const contact = {
   githubLabel: "github.com/rbeccat-stack",
 }
 
-// L'agent : agent vocal ElevenLabs qui répond aux recruteurs.
-// Le widget est affiché sur toutes les pages ; la page /agent est la destination du QR code des lettres.
-// Le paramètre d'URL ?src=… est transmis à l'agent (variable dynamique « source ») pour mesurer la provenance.
-export const agent = {
-  name: "l'agent",
-  agentId: "agent_1901m72mhnkzebn99x6bmdcbmyax",
-  scriptSrc: "https://unpkg.com/@elevenlabs/convai-widget-embed",
-  defaultSource: "site",
-  page: {
-    metaTitle: "L'agent vocal de Rémi BECCAT",
-    metaDescription:
-      "Posez vos questions à l'agent IA de Rémi BECCAT : parcours, réalisations, disponibilité. À la voix ou à l'écrit, 24 h/24.",
-    title: "Posez vos questions à l'agent de Rémi.",
-    lead:
-      "Un agent vocal IA, conçu par Rémi, qui répond à sa place sur son parcours, ses réalisations et sa disponibilité. À la voix ou à l'écrit, en deux minutes.",
-    facts: [
-      { label: "Contrat", value: "CDI ou CDD" },
-      { label: "Lieu", value: "Lyon ou hybride" },
-      { label: "Démarrage", value: "Immédiat" },
-    ],
-    console: {
-      file: "appel_agent_remi",
-      status: {
-        idle: "Prêt à vous répondre",
-        connecting: "Connexion…",
-        speaking: "L'agent parle",
-        listening: "L'agent vous écoute",
-        text: "Conversation écrite",
-        ended: "Appel terminé : le résumé part chez Rémi",
-        error: "La connexion a échoué",
-      },
-      intro: "Appuyez sur « Appeler l'agent » : il se présente, puis vous laisse choisir entre son parcours et un exemple concret.",
-      micDenied: "Micro bloqué. Autorisez-le dans votre navigateur, ou écrivez plutôt.",
-      error: "La connexion a échoué. Réessayez, ou écrivez plutôt.",
-      call: "Appeler l'agent",
-      write: "Écrire plutôt",
-      hangUp: "Raccrocher",
-      restart: "Rappeler",
-      inputLabel: "Votre message",
-      inputPlaceholder: "Écrivez un message, par exemple votre email",
-      send: "Envoyer",
-      suggestionsLabel: "Questions fréquentes",
-      askLabel: "Ou posez directement une question écrite",
-      suggestions: [
-        "Quel est son parcours ?",
-        "Un exemple concret de résultat",
-        "Est-il disponible rapidement ?",
-        "Organiser un échange de 30 minutes",
-      ],
-      you: "Vous",
-      agent: "Agent",
-      privacy:
-        "Conversation enregistrée et conservée 30 jours pour que Rémi puisse vous recontacter. [Politique de confidentialité](/confidentialite).",
-    },
-    builtTitle: "Comment Rémi l'a construit",
-    built: [
-      { label: "Voix", value: "ElevenLabs Agents, en français, interruptible à tout moment." },
-      { label: "Connaissances", value: "Le contenu de ce portfolio et son parcours, rien d'autre. Ce qu'il ne sait pas, il le transmet." },
-      { label: "Garde-fous", value: "Ni invention, ni salaire, ni engagement au nom de Rémi. Vérifié sur 20 scénarios de test." },
-      { label: "Suivi", value: "Après chaque appel, une automatisation N8N envoie à Rémi le résumé et dix informations clés." },
-    ] as { label: string; value: string }[],
-    fallback: { label: "Réserver un call", note: "Vous préférez parler directement à Rémi ?", href: "https://cal.com/remi-beccat-32m3gf/30min" },
-  },
-}
-
 export const footer = {
   copy: "© 2026 Rémi BECCAT — Growth Marketer basé à Lyon.",
   linkedin: "https://www.linkedin.com/in/remibeccat/",
   github: "https://github.com/rbeccat-stack",
   legalLinks: [
-    { label: "Appeler l'agent", href: "/agent" },
     { label: "Mentions légales", href: "/mentions-legales" },
     { label: "Confidentialité", href: "/confidentialite" },
   ],
@@ -554,8 +488,8 @@ export const confidentialite: LegalDocument = {
     "Quelles données sont traitées sur remibk-studio.fr et par mes automatisations connectées à Google Sheets et Google Drive, pourquoi, où, et comment me contacter.",
   title: "Politique de confidentialité",
   intro:
-    "Cette page explique quelles données sont traitées par ce site, par son assistant vocal et par les automatisations que j'ai connectées à mon compte Google, pourquoi, où elles sont traitées et comment exercer vos droits.",
-  updated: "Dernière mise à jour : 10 novembre 2026",
+    "Cette page explique quelles données sont traitées par ce site et par les automatisations que j'ai connectées à mon compte Google, pourquoi, où elles sont traitées et comment exercer vos droits.",
+  updated: "Dernière mise à jour : 17 décembre 2026",
   sections: [
     {
       heading: "Responsable du traitement",
@@ -572,11 +506,9 @@ export const confidentialite: LegalDocument = {
       ],
     },
     {
-      heading: "L'agent vocal",
+      heading: "L'agent vocal (retiré)",
       paragraphs: [
-        "Le bouton « Appeler l'agent » ouvre une conversation, à la voix ou à l'écrit, avec un assistant d'intelligence artificielle fourni par ElevenLabs. Le module est chargé depuis les serveurs d'ElevenLabs et ne s'active que si vous lancez une conversation, après avoir accepté ses conditions.",
-        "La conversation (audio et transcription) est enregistrée, puis analysée automatiquement pour en extraire un résumé et les informations utiles à une prise de contact : nom, entreprise, fonction, email ou téléphone si vous les donnez, besoin exprimé, et la page ou le support depuis lequel vous êtes arrivé. Ces données servent uniquement à vous recontacter au sujet d'une opportunité professionnelle.",
-        "Les conversations sont conservées 30 jours chez ElevenLabs, puis supprimées. Voir la [politique de confidentialité d'ElevenLabs](https://elevenlabs.io/privacy-policy).",
+        "L'assistant vocal fourni par ElevenLabs a été retiré de ce site le 17 décembre 2026. Les conversations passées restent conservées au plus 30 jours chez ElevenLabs, puis sont supprimées. Voir la [politique de confidentialité d'ElevenLabs](https://elevenlabs.io/privacy-policy).",
       ],
     },
     {
@@ -607,7 +539,6 @@ export const confidentialite: LegalDocument = {
         "n8n est auto-hébergé sur un serveur privé loué chez Hostinger et situé en France.",
         "Les fichiers de résultats sont stockés dans mon compte Google.",
         "Le site est hébergé par Vercel.",
-        "Les conversations avec l'agent sont traitées et stockées par ElevenLabs.",
       ],
       after: [
         "Google et Vercel peuvent traiter des données hors de l'Union européenne, selon les garanties prévues par leurs propres conditions.",
